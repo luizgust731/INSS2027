@@ -1,0 +1,463 @@
+# PROJETO: INSS | JORNADA 2027
+## Desenvolvimento de uma plataforma inteligente de preparação para concurso público
+
+Quero que você atue como uma equipe multidisciplinar formada por:
+- Product Designer (UX/UI);
+- Desenvolvedor Full Stack;
+- Especialista em plataformas educacionais;
+- Especialista em gamificação;
+- Especialista em preparação para concursos públicos;
+- Arquiteto de software.
+
+Sua missão é planejar e desenvolver uma aplicação web funcional, moderna e interativa para organizar, acompanhar e otimizar minha preparação para o concurso do Instituto Nacional do Seguro Social (INSS), com foco no concurso previsto ou esperado para 2027.
+
+Não quero apenas um dashboard com estatísticas e caixas de seleção. Quero uma verdadeira plataforma de estudos, com uma experiência visual baseada em mapas mentais interativos, trilhas de aprendizagem e progressão por etapas.
+
+# 1. OBJETIVO PRINCIPAL
+
+Desenvolver um ambiente digital no qual todo o conteúdo programático do concurso seja organizado visualmente em uma estrutura hierárquica e navegável.
+
+A plataforma deve permitir que eu:
+- Visualize todas as disciplinas e seus respectivos conteúdos.
+- Explore assuntos e subassuntos de maneira intuitiva.
+- Saiba exatamente o que precisa estudar em seguida.
+- Marque conteúdos estudados e acompanhe sua evolução.
+- Realize revisões periódicas.
+- Resolva questões e registre meu desempenho.
+- Identifique pontos fracos e conteúdos que precisam de reforço.
+- Acompanhe minha preparação até a realização da prova.
+
+O sistema deve funcionar como um orientador de estudos, não apenas como um organizador de tarefas.
+
+# 2. IDENTIDADE VISUAL E EXPERIÊNCIA
+
+Nome provisório: INSS | JORNADA 2027.
+
+Desenvolva uma interface:
+- Moderna e minimalista.
+- Profissional, organizada e intuitiva.
+- Com aparência de uma plataforma premium de produtividade.
+- Com excelente experiência em computadores e celulares.
+- Com navegação fluida e animações discretas.
+
+Referências visuais: Notion, Linear, Obsidian, Miro e plataformas modernas de aprendizagem.
+
+Utilize uma identidade visual sóbria, com tons de azul-marinho, azul, branco e cinza. Utilize cores de destaque para representar progresso, atenção, conclusão e dificuldades.
+
+Evite excesso de informações simultâneas. A interface deve transmitir clareza e organização.
+
+# 3. MAPA MENTAL INTERATIVO (FUNCIONALIDADE CENTRAL)
+
+Esta é a principal característica do projeto.
+
+Crie um mapa mental dinâmico, com o concurso INSS 2027 como elemento central.
+
+A partir dele, devem surgir ramificações representando as disciplinas.
+
+Cada disciplina deve se expandir em:
+- Assuntos;
+- Subassuntos;
+- Tópicos específicos;
+- Conteúdos complementares.
+
+Exemplo de estrutura:
+
+INSS 2027
+│
+├── Língua Portuguesa
+│   ├── Interpretação de textos
+│   ├── Tipologia textual
+│   ├── Ortografia
+│   ├── Classes de palavras
+│   ├── Sintaxe
+│   └── Pontuação
+│
+├── Direito Constitucional
+│   ├── Princípios fundamentais
+│   ├── Direitos e garantias fundamentais
+│   ├── Direitos sociais
+│   └── Organização do Estado
+│
+├── Direito Administrativo
+│   ├── Administração pública
+│   ├── Atos administrativos
+│   ├── Poderes administrativos
+│   └── Responsabilidade civil do Estado
+│
+└── Conhecimentos Previdenciários
+    ├── Seguridade Social
+    ├── Previdência Social
+    ├── Regime Geral de Previdência Social
+    ├── Segurados
+    ├── Dependentes
+    ├── Benefícios previdenciários
+    └── Custeio da Seguridade Social
+
+Essa estrutura é apenas ilustrativa. O conteúdo definitivo deve ser construído a partir de documentos oficiais e referências confiáveis.
+
+## Comportamento do mapa
+
+1. Cada disciplina deve ser representada por um nó principal.
+2. Ao clicar, a disciplina deve expandir suas ramificações.
+3. Cada assunto deve poder ser aberto individualmente.
+4. Os nós devem possuir indicadores visuais de progresso.
+5. Assuntos concluídos devem apresentar uma identificação visual própria.
+6. Assuntos pendentes devem permanecer identificáveis.
+7. Assuntos com baixo desempenho devem receber destaque.
+8. Deve ser possível aproximar, afastar, arrastar e navegar pelo mapa.
+9. Deve existir uma opção de expandir ou recolher ramificações.
+10. O mapa deve atualizar automaticamente conforme o progresso dos estudos.
+
+Implemente também conexões de pré-requisitos quando um assunto depender de outro.
+
+# 4. SISTEMA DE CHECKPOINTS
+
+Cada tópico deverá possuir uma página ou painel individual de estudos.
+
+Ao acessar um tópico, quero encontrar:
+
+- Nome da disciplina.
+- Assunto e subassunto.
+- Objetivo de aprendizagem.
+- Descrição do que preciso aprender.
+- Lista de pontos importantes.
+- Campo para anotações pessoais.
+- Espaço para inserir links de aulas e materiais.
+- Área de questões relacionadas.
+- Checkpoints de aprendizagem.
+
+Crie um sistema de progressão com as seguintes etapas:
+
+ETAPA 1 — PENDENTE
+Ainda não iniciei o conteúdo.
+
+ETAPA 2 — EM ESTUDO
+Estou estudando o conteúdo.
+
+ETAPA 3 — ESTUDADO
+Já tive contato com todo o conteúdo planejado.
+
+ETAPA 4 — EM REVISÃO
+Estou revisando e reforçando o aprendizado.
+
+ETAPA 5 — DOMINADO
+Demonstrei domínio por meio de questões e revisões.
+
+Importante: não permita que um assunto seja considerado dominado simplesmente porque marquei uma caixa de seleção.
+
+O sistema deve considerar meu desempenho em questões, revisões e autoavaliações.
+
+# 5. TRILHA INTELIGENTE DE ESTUDOS
+
+Crie uma funcionalidade chamada "Minha Próxima Missão".
+
+Ela deve analisar:
+- Conteúdos ainda não estudados.
+- Disciplinas com menor progresso.
+- Assuntos com baixo desempenho.
+- Revisões pendentes.
+- Pré-requisitos.
+- Prioridade dos conteúdos.
+
+Com essas informações, o sistema deve recomendar o próximo assunto.
+
+Apresente a recomendação em um card de destaque na página inicial.
+
+Exemplo:
+
+SUA PRÓXIMA MISSÃO
+
+Disciplina: Direito Previdenciário
+Assunto: Segurados obrigatórios
+Prioridade: Alta
+Tempo estimado: 45 minutos
+
+[ Começar estudo ]
+
+O sistema também deve permitir que eu escolha manualmente outro assunto.
+
+# 6. REVISÃO INTELIGENTE
+
+Implemente um sistema de revisão espaçada.
+
+Sugestão inicial de intervalos:
+- Primeira revisão: 24 horas.
+- Segunda revisão: 7 dias.
+- Terceira revisão: 15 dias.
+- Quarta revisão: 30 dias.
+
+Os intervalos devem ser ajustáveis conforme o desempenho.
+
+Crie uma página chamada "Central de Revisões", apresentando:
+- Revisões para hoje.
+- Revisões atrasadas.
+- Próximas revisões.
+- Conteúdos que precisam de reforço.
+
+Permita registrar o resultado de cada revisão.
+
+# 7. QUESTÕES E DESEMPENHO
+
+Crie uma área para resolução de questões.
+
+Ela deve permitir:
+- Cadastrar questões manualmente.
+- Associar questões às disciplinas e aos assuntos.
+- Registrar respostas corretas e incorretas.
+- Registrar comentários e justificativas.
+- Filtrar questões por assunto.
+- Consultar histórico de desempenho.
+
+Inclua indicadores de:
+- Total de questões resolvidas.
+- Quantidade de acertos.
+- Quantidade de erros.
+- Percentual de aproveitamento.
+- Desempenho por disciplina.
+- Desempenho por assunto.
+
+Se possível, implemente um sistema de importação de questões por arquivos CSV.
+
+Não utilize questões inventadas apresentadas como questões oficiais. Diferencie questões oficiais, questões adaptadas e questões cadastradas pelo usuário.
+
+# 8. CADERNO DE ERROS
+
+Crie uma área específica para registrar questões erradas.
+
+Cada registro deverá apresentar:
+- Questão.
+- Disciplina.
+- Assunto.
+- Minha resposta.
+- Resposta correta.
+- Explicação do erro.
+- Data do erro.
+- Situação da revisão.
+
+O sistema deverá identificar os assuntos em que apresento maior dificuldade e sugerir reforço.
+
+# 9. GAMIFICAÇÃO E MOTIVAÇÃO
+
+Quero que a experiência tenha elementos de gamificação, mas sem parecer um jogo infantil.
+
+Implemente:
+- XP por conteúdos estudados.
+- XP adicional por questões resolvidas.
+- Níveis de evolução.
+- Conquistas desbloqueáveis.
+- Sequência de dias estudados (streak).
+- Metas diárias e semanais.
+- Indicador de consistência.
+- Barra de progresso geral.
+
+Exemplos de conquistas:
+- Primeira missão concluída.
+- Primeira disciplina finalizada.
+- 100 questões resolvidas.
+- Sete dias consecutivos estudando.
+- Primeira revisão completa.
+- 80% de aproveitamento em uma disciplina.
+
+Crie uma identidade visual para essas conquistas.
+
+# 10. DASHBOARD PRINCIPAL
+
+A página inicial deve apresentar uma visão geral da preparação.
+
+Elementos obrigatórios:
+
+1. Saudação e identificação do usuário.
+2. Progresso geral do edital.
+3. Próxima missão recomendada.
+4. Meta de estudos do dia.
+5. Horas estudadas na semana.
+6. Questões resolvidas.
+7. Percentual de acertos.
+8. Revisões pendentes.
+9. Disciplinas com melhor desempenho.
+10. Disciplinas que precisam de atenção.
+11. Calendário de consistência.
+
+Inclua gráficos simples e informativos.
+
+Não sobrecarregue a tela.
+
+# 11. PLANEJAMENTO E CRONOGRAMA
+
+Desenvolva um planejador de estudos que permita definir:
+- Quantas horas posso estudar diariamente.
+- Quais dias da semana estarão disponíveis.
+- Quanto tempo dedicar a cada disciplina.
+- Metas semanais.
+- Data estimada da prova, quando divulgada.
+
+O sistema deve distribuir os conteúdos de maneira equilibrada.
+
+Permita reorganizar o cronograma sem perder o histórico de progresso.
+
+# 12. BANCO DE CONTEÚDOS E FONTES
+
+A plataforma deve possuir uma estrutura organizada para armazenar o conteúdo programático.
+
+Cada conteúdo deverá possuir:
+- Identificador único.
+- Disciplina.
+- Assunto.
+- Subassunto.
+- Descrição.
+- Prioridade.
+- Pré-requisitos.
+- Fonte de referência.
+- Status de conclusão.
+
+Crie também a possibilidade de adicionar:
+- PDFs.
+- Links de videoaulas.
+- Links de artigos.
+- Resumos.
+- Mapas mentais complementares.
+- Anotações próprias.
+
+# 13. INTELIGÊNCIA ARTIFICIAL
+
+Prepare a arquitetura para futuras funcionalidades com IA.
+
+Quero que futuramente seja possível:
+
+- Gerar resumos de conteúdos.
+- Explicar assuntos de maneira simplificada.
+- Criar flashcards automaticamente.
+- Gerar perguntas de revisão.
+- Simular provas.
+- Identificar dificuldades recorrentes.
+- Recomendar conteúdos com base no meu desempenho.
+
+A IA deverá explicar por que está recomendando determinado assunto.
+
+Não invente leis, artigos, jurisprudências ou informações previdenciárias. Sempre que possível, apresente a fonte utilizada.
+
+# 14. ORGANIZAÇÃO DO CONTEÚDO DO CONCURSO
+
+Considere inicialmente como cargo-alvo o Técnico do Seguro Social, de nível médio, com interesse em concorrer às vagas do Distrito Federal, caso sejam oferecidas no próximo edital.
+
+Utilize como referência inicial o último edital específico de Técnico do Seguro Social, publicado em 2022, organizado pelo Cebraspe.
+
+Pesquise e organize as disciplinas e os conteúdos programáticos desse edital.
+
+Entretanto:
+
+- Não trate o edital de 2022 como se fosse o edital de 2027.
+- Não invente disciplinas ou conteúdos.
+- Identifique o que é conteúdo histórico e o que é expectativa.
+- Permita editar, adicionar e remover conteúdos.
+- Estruture a plataforma para receber o novo edital quando publicado.
+- Permita atualizar a matriz de estudos sem perder o progresso já registrado.
+
+Considere também que a lotação em Brasília depende da oferta de vagas e das regras do próximo edital. Não presuma que haverá vaga no DF.
+
+# 15. ARQUITETURA E DESENVOLVIMENTO
+
+Desenvolva uma aplicação real, funcional e persistente.
+
+Requisitos:
+- Interface responsiva.
+- Navegação entre páginas.
+- Banco de dados para salvar progresso.
+- Autenticação de usuário.
+- Persistência das anotações e dos checkpoints.
+- Atualização automática dos indicadores.
+- Estrutura modular e escalável.
+- Código organizado e de fácil manutenção.
+
+Escolha tecnologias adequadas para implementar mapas interativos, visualizações de dados e armazenamento seguro.
+
+Não entregue apenas um protótipo visual com botões sem funcionalidade.
+
+Todos os elementos interativos devem funcionar.
+
+Implemente inicialmente um usuário individual, mas deixe a arquitetura preparada para expansão.
+
+# 16. ESTRUTURA DE NAVEGAÇÃO
+
+Organize o menu principal com as seguintes páginas:
+
+1. Dashboard — visão geral.
+2. Mapa Mental — navegação pelo conteúdo.
+3. Minha Jornada — sequência de estudos.
+4. Disciplinas — conteúdo programático.
+5. Central de Revisões — revisões programadas.
+6. Questões — resolução e desempenho.
+7. Caderno de Erros — dificuldades.
+8. Planejamento — cronograma.
+9. Estatísticas — evolução.
+10. Configurações — personalização.
+
+# 17. DIFERENCIAIS QUE QUERO VER
+
+Além das funcionalidades anteriores, proponha soluções criativas que realmente melhorem a experiência.
+
+Considere implementar:
+
+**A. Modo edital verticalizado**
+
+Visualização de todo o conteúdo em formato de lista hierárquica, permitindo acompanhar o percentual de conclusão de cada disciplina.
+
+**B. Modo batalha**
+
+Um ambiente para realizar pequenos desafios de questões de determinado assunto, com pontuação e tempo.
+
+**C. Radar de domínio**
+
+Uma visualização que mostre quais disciplinas estão fortes, intermediárias ou fracas.
+
+**D. Simulador de prova**
+
+Possibilidade de realizar simulados cronometrados, com quantidade de questões configurável e relatório de desempenho.
+
+**E. Modo revisão rápida**
+
+Sessões de 5 a 15 minutos com flashcards e perguntas sobre conteúdos já estudados.
+
+**F. Linha do tempo da aprovação**
+
+Uma representação visual da jornada, mostrando as etapas já vencidas e as próximas metas.
+
+**G. Painel de inteligência de estudos**
+
+Um sistema que analise meus resultados e apresente observações como:
+
+"Seu desempenho em interpretação de textos está melhorando."
+
+"Você apresenta dificuldades recorrentes em benefícios previdenciários."
+
+"Há três assuntos importantes aguardando revisão."
+
+# 18. ENTREGA DO PROJETO
+
+Quero que você desenvolva o projeto por etapas, priorizando uma aplicação funcional.
+
+ETAPA 1 — Estrutura visual e identidade.
+ETAPA 2 — Dashboard e navegação.
+ETAPA 3 — Mapa mental interativo.
+ETAPA 4 — Cadastro de conteúdos e checkpoints.
+ETAPA 5 — Persistência de dados.
+ETAPA 6 — Cronograma e revisões.
+ETAPA 7 — Questões e estatísticas.
+ETAPA 8 — Gamificação.
+ETAPA 9 — Funcionalidades inteligentes.
+
+Antes de finalizar, teste os fluxos de navegação, atualização do progresso e persistência dos dados.
+
+Se alguma funcionalidade não puder ser implementada imediatamente, apresente uma alternativa funcional e deixe claro o que ainda está pendente.
+
+**DIRETRIZ FINAL:**
+
+Pense neste projeto como uma plataforma que acompanha um candidato desde o primeiro dia de preparação até o dia da prova.
+
+Quero abrir o sistema e sentir que tenho um caminho claro para percorrer.
+
+O mapa mental deve ser o coração da experiência. O progresso deve ser visível. As revisões devem ser inteligentes. E cada sessão de estudos deve me aproximar da aprovação.
+
+Não sacrifique a funcionalidade em favor da estética. Quero os dois.
+
+Construa algo que realmente dê vontade de estudar todos os dias.
